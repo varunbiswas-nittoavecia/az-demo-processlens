@@ -1,0 +1,11 @@
+{
+  "name": "processlens-api",
+  "version": "1.0.0",
+  "description": "ProcessLens Azure Functions API",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.0"
+  }
+}
